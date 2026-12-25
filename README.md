@@ -1,4 +1,4 @@
-# EC-Team-51-emostream-concurrent-emoji-broadcast-over-event-driven-architecture
+# Emostream-concurrent-emoji-broadcast-over-event-driven-architecture
 
 # How to run
 Run all these files in order in different terminals:<br>
